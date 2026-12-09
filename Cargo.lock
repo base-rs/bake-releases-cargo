@@ -116,7 +116,7 @@ dependencies = [
 
 [[package]]
 name = "bake-releases-cargo"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "bake",
  "serde",
