@@ -1,6 +1,6 @@
 # Releases
 
-## Unreleased
+## v0.2.4
 
 - Install the Bake launcher from the separate `cargo-bake` package in generated publishing workflows.
 

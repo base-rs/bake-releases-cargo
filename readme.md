@@ -97,6 +97,10 @@ Prepare a release with `cargo bake cargo:release:patch` (or `minor`, `major`, or
 
 See [releases.md](releases.md) for the full release history.
 
+### v0.2.4
+
+- Install the Bake launcher from the separate `cargo-bake` package in generated publishing workflows.
+
 ### v0.2.3
 
 - Point the package repository and documentation links at `base-rs/bake-releases-cargo` and the other `base-rs` repositories.
@@ -106,11 +110,6 @@ See [releases.md](releases.md) for the full release history.
 ### v0.2.2
 
 - Expose task APIs at the crate root while preserving legacy function and descriptor paths and registered command names.
-
-### v0.2.1
-
-- Adopt `socketry-project` 0.3.7 for shared project tasks and Markdown normalization.
-- Require the aggregate test and coverage result for pull request merges.
 
 <!-- bake-readme:releases:end -->
 
