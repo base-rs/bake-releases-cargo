@@ -1,5 +1,9 @@
 # Releases
 
+## Unreleased
+
+- Install the Bake launcher from the separate `cargo-bake` package in generated publishing workflows.
+
 ## v0.2.3
 
 - Point the package repository and documentation links at `base-rs/bake-releases-cargo` and the other `base-rs` repositories.
