@@ -131,7 +131,6 @@ name = "bake-releases-cargo-project"
 version = "0.0.0"
 dependencies = [
  "bake",
- "bake-cargo",
  "bake-releases-cargo",
  "base-project",
 ]
