@@ -15,7 +15,7 @@ Follow the shared [Base Rust conventions](https://github.com/base-rs/base-projec
 Install the Bake launcher and run the standard project checks:
 
 ```sh
-cargo install bake --locked
+cargo install cargo-bake --locked
 cargo bake test:coverage
 ```
 
