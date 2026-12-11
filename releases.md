@@ -1,6 +1,6 @@
 # Releases
 
-## Unreleased
+## v0.2.5
 
 - Deprecate this crate in favour of [`bake-cargo`](https://github.com/base-rs/bake-cargo), whose `cargo:*` tasks cover the same work.
 

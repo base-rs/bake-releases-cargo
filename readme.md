@@ -99,6 +99,10 @@ Prepare a release with `cargo bake cargo:release:patch` (or `minor`, `major`, or
 
 See [releases.md](releases.md) for the full release history.
 
+### v0.2.5
+
+- Deprecate this crate in favour of [`bake-cargo`](https://github.com/base-rs/bake-cargo), whose `cargo:*` tasks cover the same work.
+
 ### v0.2.4
 
 - Install the Bake launcher from the separate `cargo-bake` package in generated publishing workflows.
@@ -108,10 +112,6 @@ See [releases.md](releases.md) for the full release history.
 - Point the package repository and documentation links at `base-rs/bake-releases-cargo` and the other `base-rs` repositories.
 - Install the `bake` launcher instead of the retired `socketry-cargo-bake` in generated publishing workflows.
 - Declare Rust 1.88 as the minimum supported version in `rust-version`, for the let-chains in this crate and in `bake-macros` 0.20 and for the `icu_*` crates that `ureq` uses through `url`.
-
-### v0.2.2
-
-- Expose task APIs at the crate root while preserving legacy function and descriptor paths and registered command names.
 
 <!-- bake-readme:releases:end -->
 
