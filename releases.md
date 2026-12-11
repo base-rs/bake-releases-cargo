@@ -1,5 +1,9 @@
 # Releases
 
+## Unreleased
+
+- Deprecate this crate in favour of [`bake-cargo`](https://github.com/base-rs/bake-cargo), whose `cargo:*` tasks cover the same work.
+
 ## v0.2.4
 
 - Install the Bake launcher from the separate `cargo-bake` package in generated publishing workflows.

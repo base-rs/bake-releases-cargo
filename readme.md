@@ -1,5 +1,7 @@
 # `bake-releases-cargo`
 
+> \[!WARNING] `bake-releases-cargo` is deprecated and no longer maintained. Use [`bake-cargo`](https://github.com/base-rs/bake-cargo), whose `cargo:*` tasks cover the same work: packaging, publishing, release pull requests and tags, GitHub Releases, publishing workflows, repository settings, and trusted publishing.
+
 `bake-releases-cargo` provides reusable Bake tasks for Cargo workspace releases. Tasks are registered beneath `releases:cargo`. Add the package to an unpublished `bake/` task binary and regenerate its task links:
 
 ```sh
