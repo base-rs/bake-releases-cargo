@@ -5,7 +5,7 @@ edition = "2024"
 rust-version = "1.88"
 license = "MIT"
 repository = "https://github.com/base-rs/bake-releases-cargo"
-description = "Cargo and GitHub release automation tasks for Bake"
+description = "Deprecated: use bake-cargo. Cargo and GitHub release automation tasks for Bake"
 readme = "readme.md"
 include = [
     "src/**",
